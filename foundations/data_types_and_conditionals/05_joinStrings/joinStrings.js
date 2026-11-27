@@ -1,3 +1,10 @@
+let firstName = "Carlos";
+let lastName = "Stevenson";
+let currentYear = 1965;
+let birthYear = 1947;
+
+console.log("Hello! My name is " + firstName + " " + lastName + " and i am " + (currentYear - birthYear) + " years old.")
+
 /*
  First name: Carlos
  Last name: Stevenson
@@ -8,10 +15,6 @@
 */
 
 // Add your code right below, good luck!
-
-
-
-
 
 // Do not change this
 module.exports = {
