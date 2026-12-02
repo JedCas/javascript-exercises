@@ -1,5 +1,5 @@
 const removeFromArray = function(array, ...args) {
-    return array.filter(val => !args.includes(val))
+    return array.filter(val => !args.includes(val));s
 };
 
 // Do not edit below this line
